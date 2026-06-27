@@ -1,0 +1,382 @@
+{
+  "id": "sun-alcentian-one",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@alcentian_one Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_c9a909649ae7",
+    "display_name": "alcentian_one",
+    "user_id": "@alcentian_one",
+    "description": "Community Archive-derived proof-of-search sun for @alcentian_one.",
+    "document_count": 4681,
+    "word_count": 126196,
+    "active_days": 653,
+    "emissions": [
+      "Life",
+      "Time",
+      "Love",
+      "Here",
+      "Feel",
+      "See"
+    ],
+    "generated_at": "2026-06-27T15:25:28.990435+00:00",
+    "color": "#f59e0b",
+    "mass": 11.746
+  },
+  "planets": [
+    {
+      "id": "planet_49039e84843b",
+      "name": "Life",
+      "summary": "Archive cluster around life: 3631 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "life",
+        "world",
+        "self",
+        "now",
+        "good"
+      ],
+      "artifacts": [
+        {
+          "id": "art_27ba6666be33",
+          "title": "Life receipt from 2024-04-18",
+          "excerpt": "pretty frickin wild that this is just part of the human experience \n\nwhen i left the monastery after a month of sitting meditation i felt like i could walk thru walls. deep connection w total ease for the week after even as i travelled home https://t.co/QURJPiXH8i",
+          "source_document_id": "1780808742482636990",
+          "timestamp": "2024-04-18T04:01:04+00:00",
+          "url": "https://x.com/alcentian_one/status/1780808742482636990",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: life, world, self, now."
+        },
+        {
+          "id": "art_db6a745d395e",
+          "title": "Life receipt from 2023-06-18",
+          "excerpt": "genuinely met some of the coolest people in the world at vibecamp",
+          "source_document_id": "1670484123578761218",
+          "timestamp": "2023-06-18T17:30:25+00:00",
+          "url": "https://x.com/alcentian_one/status/1670484123578761218",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: life, world, self, now."
+        },
+        {
+          "id": "art_1120a139f86f",
+          "title": "Life receipt from 2021-12-23",
+          "excerpt": "@orangebook_ Realizing that i didn’t need to anticipate every possible thought of the people around me was the single most liberating moment of my life.\n\nI never realized how much energy I was wasting with a desperate attempt to please and control.",
+          "source_document_id": "1474016407306309638",
+          "timestamp": "2021-12-23T13:57:52+00:00",
+          "url": "https://x.com/alcentian_one/status/1474016407306309638",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: life, world, self, now."
+        },
+        {
+          "id": "art_a95918c2b69c",
+          "title": "Life receipt from 2024-04-06",
+          "excerpt": "yaooo anyone know someone who's nice w graphic design? looking for some help on a logo / company branding",
+          "source_document_id": "1776728824761213438",
+          "timestamp": "2024-04-06T21:48:56+00:00",
+          "url": "https://x.com/alcentian_one/status/1776728824761213438",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: life, world, self, now."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_f2956c7f16b2",
+      "proof_score": 1,
+      "mass": 34.204,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_ba35600a41a6",
+      "name": "Time",
+      "summary": "Archive cluster around time: 273 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "time",
+        "first",
+        "here",
+        "new",
+        "love"
+      ],
+      "artifacts": [
+        {
+          "id": "art_beae5cbbc307",
+          "title": "Time receipt from 2023-06-20",
+          "excerpt": "my heart seams with love, ready to receive and return love-flows back to you \n\nthanks to all @vibecamp_ whether we played, laughed, talked or danced - i had a joyous time with you and will remember this moment where i saw the large-scale manifestation of a dream… https://t.co/MmJctxP5UT",
+          "source_document_id": "1671269429819088898",
+          "timestamp": "2023-06-20T21:30:57+00:00",
+          "url": "https://x.com/alcentian_one/status/1671269429819088898",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, first, here, new."
+        },
+        {
+          "id": "art_5656fbf25dc6",
+          "title": "Time receipt from 2023-02-21",
+          "excerpt": "alrighty! \n\nyesterday was confronted by the facts: \n- living alone for the first time \n- in a city/country who's language i dont speak or read\n- and i have no friends or streams of revenue \n\nand can't even lie i was utterly overwhelmed by it all. \nbut perspective is a crazy thing",
+          "source_document_id": "1627881509939216384",
+          "timestamp": "2023-02-21T04:02:51+00:00",
+          "url": "https://x.com/alcentian_one/status/1627881509939216384",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, first, here, new."
+        },
+        {
+          "id": "art_3bbfe7b35396",
+          "title": "Time receipt from 2024-08-09",
+          "excerpt": "spoke about dmt w a new friend this morning and 1 hr later received a text from another friend inviting me to join them in a safe setting &amp; smoke \n\nthis would be my first time and i am a little scared \n\ndmt-experienced friends do u have any words of advice / encouragement?",
+          "source_document_id": "1822018116307841077",
+          "timestamp": "2024-08-09T21:12:25+00:00",
+          "url": "https://x.com/alcentian_one/status/1822018116307841077",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, first, here, new."
+        },
+        {
+          "id": "art_f12e4cc4d47c",
+          "title": "Time receipt from 2024-05-15",
+          "excerpt": "ok this rocks and also\nfuck tpot!!\n\ni need to focus my time &amp; energy on the land people &amp; commons around me there is so much richness so much to give and receive right here!!!\n\n(this is a message for myself, tpot i love u even if we havent met u are golden u are stellar) https://t.co/KwrwY0BJkp",
+          "source_document_id": "1790781343820853258",
+          "timestamp": "2024-05-15T16:28:38+00:00",
+          "url": "https://x.com/alcentian_one/status/1790781343820853258",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, first, here, new."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_2f8c99611e2d",
+      "proof_score": 0.911,
+      "mass": 27.721,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_8424e5856360",
+      "name": "Love",
+      "summary": "Archive cluster around love: 271 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "love",
+        "self",
+        "see",
+        "here",
+        "something"
+      ],
+      "artifacts": [
+        {
+          "id": "art_530c5fd0d0b5",
+          "title": "Love receipt from 2023-07-29",
+          "excerpt": "today marks my 23rd cycle around the sun!! ☀️ i would love to hear any of the following:\n\na. a message / lesson that was resonant for u at 23 \n\nb. where / how u would direct energy &amp; awareness if u were 23 today \n\nc. an invitation to co-create / vibe in the near future \n\nLOVE 🥏 https://t.co/Y9slej8WAt",
+          "source_document_id": "1685355317285023744",
+          "timestamp": "2023-07-29T18:23:14+00:00",
+          "url": "https://x.com/alcentian_one/status/1685355317285023744",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, self, see, here."
+        },
+        {
+          "id": "art_1a35febd91da",
+          "title": "Love receipt from 2024-07-15",
+          "excerpt": "has anyone ever heard the voice of someone they love loud and clear as if spoken by your ear?\n\ncause i just heard someone say my name and it totally snapped me from drowsy to awake and i know exactly who it was",
+          "source_document_id": "1812791249750872259",
+          "timestamp": "2024-07-15T10:08:08+00:00",
+          "url": "https://x.com/alcentian_one/status/1812791249750872259",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, self, see, here."
+        },
+        {
+          "id": "art_6e556061cdab",
+          "title": "Love receipt from 2023-06-18",
+          "excerpt": "@algekalipso workshop was my peak stimulating experience for all of vibecamp - masterful &amp; invigorating exploration of consciousness that left me burning with curiosity and brimming with love. super stoked to delve deeper with you and thank you for sharing your mind &amp; work!! https://t.co/HJBDFXn4Kc",
+          "source_document_id": "1670581647698173954",
+          "timestamp": "2023-06-18T23:57:57+00:00",
+          "url": "https://x.com/alcentian_one/status/1670581647698173954",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, self, see, here."
+        },
+        {
+          "id": "art_89491402a183",
+          "title": "Love receipt from 2024-05-02",
+          "excerpt": "working w hart has been a tremendous joy!\n\ni feel taller, more relaxed, warm, open, and spacious in each session. truly just a lovely supportive presence, i love his process &amp; his feedback is specific, genuine, and priceless\n\nhighly recommend if u want to rediscover your voice❤️‍🔥 https://t.co/gSoYe6Cgsk",
+          "source_document_id": "1786028386248278193",
+          "timestamp": "2024-05-02T13:42:04+00:00",
+          "url": "https://x.com/alcentian_one/status/1786028386248278193",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, self, see, here."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_01fcd36d04b7",
+      "proof_score": 0.911,
+      "mass": 27.083,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_0052b73b6738",
+      "name": "Here",
+      "summary": "Archive cluster around here: 187 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "here",
+        "now",
+        "feel",
+        "see",
+        "share"
+      ],
+      "artifacts": [
+        {
+          "id": "art_50d6201fbbfb",
+          "title": "Here receipt from 2024-01-14",
+          "excerpt": "hey tpot are we curating any resources for teachers of the younger generations?\n\ni see a lot of people coaching &amp; leading workshops n whatnot, less of this stuff being applied/offered in a high school setting. \n\ni’m very interested in transferring the wisdom here to the classroom",
+          "source_document_id": "1746346768726405280",
+          "timestamp": "2024-01-14T01:41:29+00:00",
+          "url": "https://x.com/alcentian_one/status/1746346768726405280",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, now, feel, see."
+        },
+        {
+          "id": "art_6a0fca9b9440",
+          "title": "Here receipt from 2023-11-22",
+          "excerpt": "here is what i want to see: \n\na social media where the only public sharing is Quests. \n\nno news feed, no permashare, no global microphone rammed down your throat -\n\njust Quests.\n\ndirect. relational. collaboration. \n\nmaximize for ease of catalyzing focused, collective action…",
+          "source_document_id": "1727195683294499115",
+          "timestamp": "2023-11-22T05:21:55+00:00",
+          "url": "https://x.com/alcentian_one/status/1727195683294499115",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, now, feel, see."
+        },
+        {
+          "id": "art_be0b4f23e599",
+          "title": "Here receipt from 2023-06-19",
+          "excerpt": "feel like i wanna embrace slow growth &amp; mutual aid as guiding principles for post vc connection &amp; co-weaving \n\nplant a seed here if you wanna deepen trust together &amp; co-create over the next year \n\nwe can come back anytime and water them together 🌱",
+          "source_document_id": "1670584324847022080",
+          "timestamp": "2023-06-19T00:08:35+00:00",
+          "url": "https://x.com/alcentian_one/status/1670584324847022080",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, now, feel, see."
+        },
+        {
+          "id": "art_8598c09b92d7",
+          "title": "Here receipt from 2023-02-20",
+          "excerpt": "wheeoo folks this is harder than i could’ve know (have cried every day here lol) but working to set small goals and celebrate each day\n\ntoday, day 1/80 in kobe:\n- figured out laundry ✅\n- figured out shower ✅\n- bought local tofu ✅\n- walking hours ✅ https://t.co/yN41CEIMVW",
+          "source_document_id": "1627569501800910849",
+          "timestamp": "2023-02-20T07:23:02+00:00",
+          "url": "https://x.com/alcentian_one/status/1627569501800910849",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: here, now, feel, see."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_bf508b1ee2c4",
+      "proof_score": 0.874,
+      "mass": 26.247,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_c7580823d958",
+      "name": "Feel",
+      "summary": "Archive cluster around feel: 158 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "feel",
+        "need",
+        "good",
+        "day",
+        "could"
+      ],
+      "artifacts": [
+        {
+          "id": "art_8b29214cc441",
+          "title": "Feel receipt from 2024-07-08",
+          "excerpt": "lowkey i feel like the answer is more mens circles / brotherhood spaces / fella huddles\n\nnot at all a dis or exclusionary move just acknowledging that fraternal support seems deeply biologically &amp; socially fucking necessary and we are SERIOUSLY lacking &amp; deprived… https://t.co/T5qWkvzZSZ",
+          "source_document_id": "1810416603789672639",
+          "timestamp": "2024-07-08T20:52:08+00:00",
+          "url": "https://x.com/alcentian_one/status/1810416603789672639",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: feel, need, good, day."
+        },
+        {
+          "id": "art_5c58f1548158",
+          "title": "Feel receipt from 2024-04-18",
+          "excerpt": "if i look back at it the conditions were basically perfect for me to feel\n\na. totally fearless\nb. impartial \nc. relaxed \nd. wonder, awe, and joy \n\nsince i had no expectations i was just super happy in the present &amp; could drop into whatever lvl people met me  at",
+          "source_document_id": "1780808745477423541",
+          "timestamp": "2024-04-18T04:01:05+00:00",
+          "url": "https://x.com/alcentian_one/status/1780808745477423541",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: feel, need, good, day."
+        },
+        {
+          "id": "art_c6928b110ba6",
+          "title": "Feel receipt from 2022-05-12",
+          "excerpt": "update: 35/35 pages, college is done! beautiful sunny day to top it off. not really processing yet but i feel happy relaxed tired proud peaceful…\n\nnow to enjoy one last week with my seniors before the big day :) https://t.co/9eXYnzwUk5",
+          "source_document_id": "1524880059567333380",
+          "timestamp": "2022-05-12T22:31:51+00:00",
+          "url": "https://x.com/alcentian_one/status/1524880059567333380",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: feel, need, good, day."
+        },
+        {
+          "id": "art_485cfa635105",
+          "title": "Feel receipt from 2022-05-11",
+          "excerpt": "26/35 pages of my senior year done! drinking coffee and eating french toast sticks. feel much better than a few days ago when this looked impossibly tall 🌿",
+          "source_document_id": "1524381673558884354",
+          "timestamp": "2022-05-11T13:31:27+00:00",
+          "url": "https://x.com/alcentian_one/status/1524381673558884354",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: feel, need, good, day."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_7623748ed388",
+      "proof_score": 0.857,
+      "mass": 26.101,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_598b81309136",
+      "name": "See",
+      "summary": "Archive cluster around see: 161 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "see",
+        "want",
+        "could",
+        "now",
+        "today"
+      ],
+      "artifacts": [
+        {
+          "id": "art_1ebd34424b06",
+          "title": "See receipt from 2023-02-22",
+          "excerpt": "first meal cooked in a new kitchen!\n\nfollowed absolutely no recipe, used veggies ive never seen, and added sauces n spices who’s labels i could not see 😄 lets get into it  🍽 https://t.co/lY0GGk9qyS",
+          "source_document_id": "1628276233720197121",
+          "timestamp": "2023-02-22T06:11:20+00:00",
+          "url": "https://x.com/alcentian_one/status/1628276233720197121",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: see, want, could, now."
+        },
+        {
+          "id": "art_94a3f48d8180",
+          "title": "See receipt from 2023-06-22",
+          "excerpt": "what if we start to see people as magical spells in the process of casting?\n\nwhat if we see people as the nexus of a whole social universe in the weaving?\n\nwhat if we agree to listen for the magic between us, introduce our friends, and give rise to infinities kin? https://t.co/KLFbdtA59B",
+          "source_document_id": "1671708943859499008",
+          "timestamp": "2023-06-22T02:37:25+00:00",
+          "url": "https://x.com/alcentian_one/status/1671708943859499008",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: see, want, could, now."
+        },
+        {
+          "id": "art_6bb21bfb4e32",
+          "title": "See receipt from 2024-02-22",
+          "excerpt": "was talking with a great mentor/friend last night and she helped me realize i’ve been fixating a bit on the career trajectory. \n\ni do wanna teach &amp; see how it fits me but more than that, what i really really want rn \n\nIS TO LIVE IN NYC WITH FRIENDS!",
+          "source_document_id": "1760676166145564786",
+          "timestamp": "2024-02-22T14:41:24+00:00",
+          "url": "https://x.com/alcentian_one/status/1760676166145564786",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: see, want, could, now."
+        },
+        {
+          "id": "art_3b0eb793b248",
+          "title": "See receipt from 2024-09-19",
+          "excerpt": "this is pretty darn fascinating. inspiring to see how our imagination can transform the quality of certain social functions (ie promoting, badgering people for submissions) when done thru the creation of a mascot / avatar like this one\n\ntakes living art to a new lvl https://t.co/8jADyLcMX2",
+          "source_document_id": "1836780197024059402",
+          "timestamp": "2024-09-19T14:51:39+00:00",
+          "url": "https://x.com/alcentian_one/status/1836780197024059402",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: see, want, could, now."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_44749981473d",
+      "proof_score": 0.859,
+      "mass": 26.007,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
